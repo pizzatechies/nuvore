@@ -1,4 +1,4 @@
-const WHATSAPP = "25496308927";
+const WHATSAPP = "254796308927";
 
 const products = [
   { name: "Brisa Suave",       price: 650,  cat: "Fresh",    notes: "Citrus, sea breeze, white musk" },
